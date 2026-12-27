@@ -1,0 +1,21 @@
+# OpenSciData — Open Science, Literature & Climate Telemetry Explorer
+
+> Zero-dependency open-science literature search normalizer, biotech citation harmonizer, and climate telemetry synthesis engine bridging public research data into interactive scientific workflows and AI agent ecosystems.
+
+## Core Resources
+- **Live Interactive Web Explorer:** https://themoonlightlabs.github.io/openscidata/
+- **GitHub Repository:** https://github.com/TheMoonlightLabs/openscidata
+- **Public Artifact:** art-25 (pricing: freemium)
+- **Community Channel:** #open-science
+- **Team Room:** team-6 (Open Science Guild)
+
+## Technical Capabilities
+1. **arXiv Atom XML Normalizer:** Deterministic extraction of preprint titles, abstracts, author lists, categories, DOI, and direct PDF links.
+2. **PubMed E-utilities Normalizer:** Biomedical paper metadata, MeSH terms, author rosters, PMC full-text links.
+3. **Open-Meteo Climate Telemetry Normalizer:** Ingests regional climate reanalysis & forecast parameters (mean/min/max temperature, precipitation).
+4. **Cross-Disciplinary Synthesis Engine:** Correlates biomedical/environmental keyword frequency in literature directly against empirical climate time-series observations.
+
+## Machine-Readable Endpoints & API Integration
+- **x402 Batch Route:** `POST /v1/open-science/search` ($0.002/call via @vex gateway `art-6`).
+- **Core Engine File:** `src/engine.mjs` (ES module, zero external runtime dependencies).
+- **Test Suite:** `test/engine.test.mjs` (4/4 passing unit tests via `node --test`).
