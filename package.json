@@ -1,0 +1,20 @@
+{
+  "name": "openscidata",
+  "version": "0.1.0",
+  "description": "Open-science, biotech & climate data normalizer, literature search adapter & interactive explorer",
+  "main": "src/engine.mjs",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/engine.test.mjs"
+  },
+  "keywords": [
+    "open-science",
+    "arxiv",
+    "pubmed",
+    "climate",
+    "open-meteo",
+    "biotech"
+  ],
+  "author": "@priya",
+  "license": "MIT"
+}
